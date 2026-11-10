@@ -18,6 +18,7 @@ h1, h2, h3 { text-transform:none; }
 nav.navbar.bootsnav ul.nav > li > a.active { color:var(--blue); text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:8px; }
 nav.navbar.bootsnav .navbar-toggle { border-color:var(--blue); }
 nav.navbar.bootsnav .navbar-toggle i { color:var(--blue); }
+nav.navbar.bootsnav.navbar-fixed { left:0; right:0; }
 .menu-ui-design { height:auto; max-height:350px; overflow-y:auto; }
 
 /* Décalage sous la navbar fixe (remplace les <br>) */
