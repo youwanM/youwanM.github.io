@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block extra_css %}
+	<link rel="stylesheet" href="assets/css/stylepubli.css">
+{% endblock %}
+
+{% block content %}
+	<section id="Publications" class="page-section">
+		<div class="section-heading text-center">
+			<h1>Publications</h1>
+		</div>
+		<p class="pub-intro">Automatically updated from <a href="{{ profile.contact.hal_cv_url }}" target="_blank" rel="noopener">HAL</a>.</p>
+		<div class="container_publications">
+			{% for cat, docs in publications_by_category %}
+			<h2 class="Rubrique">{{ cat }}</h2>
+			{% for doc in docs %}
+			<dl class="NoticeRes">
+				<dt class="ChampRes">titre</dt>
+				<dd class="ValeurRes Titre">
+					{% if doc.url %}
+					<a href="{{ doc.url }}"{% if doc.lang == 'fr' %} lang="fr"{% endif %} target="_blank" rel="noopener">{{ doc.title }}</a>
+					{% else %}
+					{{ doc.title }}
+					{% endif %}
+				</dd>
+				<dt class="ChampRes">auteur</dt>
+				<dd class="ValeurRes Auteurs">
+					{% for author in doc.authors -%}
+					{% if not loop.first %}, {% endif %}{% if author == highlight_author %}<b>{{ author }}</b>{% else %}{{ author }}{% endif %}
+					{%- endfor %}
+				</dd>
+				<dt class="ChampRes">article</dt>
+				<dd class="ValeurRes article">
+					{% if doc.venue %}<i>{{ doc.venue }}</i>{% endif %}{% if doc.venue and doc.venue_rest %}, {% endif %}{{ doc.venue_rest }}{% if doc.doi %}. <a href="https://doi.org/{{ doc.doi }}" target="_blank" rel="noopener">doi:{{ doc.doi }}</a>{% endif %}
+				</dd>
+				<dt class="ChampRes">Accès au texte intégral et bibtex</dt>
+				<dd class="ValeurRes Fichier_joint">
+					{% if doc.pdf %}<a href="{{ doc.pdf }}" target="_blank" rel="noopener">[PDF]</a> {% endif %}{% if doc.bibtex_url %}<a href="{{ doc.bibtex_url }}" target="_blank" rel="noopener">[BibTeX]</a>{% endif %}
+				</dd>
+			</dl>
+			{% endfor %}
+			{% endfor %}
+		</div>
+	</section>
+{% endblock %}

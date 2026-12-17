@@ -19,6 +19,7 @@
 	<link rel="stylesheet" href="assets/css/custom.css">
 </head>
 <body>
+	<a class="skip-link" href="#main-content">Skip to main content</a>
 	<header class="top-area">
 		<div class="header-area">
 			<nav class="navbar navbar-default bootsnav navbar-fixed dark no-background" aria-label="Main navigation">
@@ -31,11 +32,11 @@
 					</div>
 					<div class="collapse navbar-collapse menu-ui-design" id="navbar-menu">
 						<ul class="nav navbar-nav navbar-right" data-in="fadeInDown" data-out="fadeOutUp">
-					<li class="fixed-menu"><a href="index.html#Aboutme">About me</a></li>
-					<li class="fixed-menu"><a href="curriculum.html">Curriculum</a></li>
-					<li class="fixed-menu"><a href="publications.html">Publications</a></li>
-					<li class="fixed-menu"><a href="community.html" class="active" aria-current="page">Community</a></li>
-					<li class="fixed-menu"><a href="outreach.html">Outreach</a></li>
+							<li class="fixed-menu"><a href="index.html#Aboutme">About me</a></li>
+							<li class="fixed-menu"><a href="curriculum.html">Curriculum</a></li>
+							<li class="fixed-menu"><a href="publications.html">Publications</a></li>
+							<li class="fixed-menu"><a href="community.html" class="active" aria-current="page">Community</a></li>
+							<li class="fixed-menu"><a href="outreach.html">Outreach</a></li>
 						</ul>
 					</div>
 				</div>
@@ -44,28 +45,46 @@
 		<div class="clearfix"></div>
 	</header>
 
+	<main id="main-content">
 	<section id="Community" class="page-section">
 		<div class="section-heading text-center">
 			<h1>Community</h1>
 		</div>
 		<div class="container">
-			<h2 class="subsection">Conferences &amp; seminars 🗣️</h2>
-			<!-- À compléter : MICCAI 2026 Workshops (Strasbourg, octobre 2026) – présentation ? ; IABM 2025 et ISBI 2026 – présentations ? -->
+			<h2 class="subsection">Conferences &amp; seminars <span aria-hidden="true">🗣️</span></h2>
 			<ul>
 				<li>
+					<h3>OuestMR 2026 — Workshop Organizer</h3>
+					<p>
+						Organizer of OuestMR, a multidisciplinary workshop by and for early-career researchers in Magnetic Resonance Imaging in North-West France, supported by the <a href="https://sfrmbm.fr/" target="_blank" rel="noopener">SFRMBM</a> (December 14, 2026, Inria Conference Center, Rennes, France).
+[<a href="https://ouestmr.github.io/" target="_blank" rel="noopener">Website</a>] [<a href="https://unidivers.fr/ouestmr-jeunes-chercheurs-irm/" target="_blank" rel="noopener">Press article</a>]					</p>
+				</li>
+				<li>
 					<h3>IEEE ISBI 2026 Clinical Day</h3>
-					<p>Panelist at the <a href="https://biomedicalimaging.org/2026/clinical-day/" target="_blank" rel="noopener">roundtable discussion</a> on clinical translation of methods, better metrics, and data regulation (April 8–11, 2026, London, UK).</p>
+					<p>
+						Panelist at the <a href="https://biomedicalimaging.org/2026/clinical-day/" target="_blank" rel="noopener">roundtable discussion</a> on clinical translation of methods, better metrics, and data regulation (April 8–11, 2026, London, UK).
+					</p>
 				</li>
 				<li>
 					<h3>Invited seminar: Team MIND (CEA/Inria, Saclay, France)</h3>
-					<p>Presented the current research projects of team Empenn on March 17, 2026. [<a href="https://inria.hal.science/hal-05573442/file/PresentationSeminaireMIND.pdf" target="_blank" rel="noopener">Slides</a>]</p>
+					<p>
+						Presented the current research projects of team Empenn on March 17, 2026.
+[<a href="https://inria.hal.science/hal-05573442/file/PresentationSeminaireMIND.pdf" target="_blank" rel="noopener">Slides</a>]					</p>
+				</li>
+				<li>
+					<h3>Invited seminar: MR Technologists Seminar, CHU Rennes</h3>
+					<p>
+						Talk <em>“Segmentation des lésions chroniques de l’AVC par IA”</em> at the Séminaire des manipulateurs en électroradiologie, CHU Rennes (May 2025, Rennes, France).
+[<a href="https://inria.hal.science/hal-05069448/file/Segmentation%20des%20lesions%20chroniques%20de%20l%E2%80%99AVC%20par%20IA.pdf" target="_blank" rel="noopener">Slides</a>] [<a href="https://inria.hal.science/hal-05069448" target="_blank" rel="noopener">HAL</a>]					</p>
 				</li>
 				<li>
 					<h3>IABM 2025</h3>
-					<p>Official photographer for the IABM (<span lang="fr">Colloque Français d’Intelligence Artificielle en Imagerie Biomédicale</span>) conference in Nice, France.</p>
+					<p>
+						Official photographer for the IABM (Colloque Français d’Intelligence Artificielle en Imagerie Biomédicale) conference in Nice, France.
+					</p>
 				</li>
 			</ul>
-			<h2 class="subsection">Awards 🏆</h2>
+			<h2 class="subsection">Awards <span aria-hidden="true">🏆</span></h2>
 			<ul>
 				<li>
 					<h3>National Laureate of the StarThèse 2025 challenge</h3>
@@ -75,6 +94,7 @@
 			</ul>
 		</div>
 	</section>
+	</main>
 
 	<footer id="footer-copyright" class="footer-copyright">
 		<div class="container">
@@ -83,11 +103,10 @@
 			</div>
 		</div>
 		<div id="scroll-Top">
-			<div class="return-to-top"><i class="fa fa-angle-up" id="scroll-top" aria-hidden="true"></i></div>
+			<button type="button" class="return-to-top" aria-label="Back to top"><i class="fa fa-angle-up" id="scroll-top" aria-hidden="true"></i></button>
 		</div>
 	</footer>
 
-	<!-- Scripts conservés tels quels : assets/js/custom.js n'a pas été relu (voir README) -->
 	<script src="assets/js/jquery.js"></script>
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js"></script>
 	<script src="assets/js/bootstrap.min.js"></script>

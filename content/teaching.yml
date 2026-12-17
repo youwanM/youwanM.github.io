@@ -1,0 +1,23 @@
+# Teaching experience (reverse chronological)
+# Optional per-entry field: show_on: [website, cv] (defaults to both)
+
+- year: 2026
+  university: Université de Rennes
+  audience: Graduate students in Signals and Images in Biology and Medicine (M2 SIBM)
+  course: AI as a research companion
+  hours: 2
+  type: Lecture
+
+- year: 2026
+  university: Université de Rennes
+  audience: Graduate students in Artificial Intelligence and Applications (IAA)
+  course: AI for healthcare
+  hours: 12
+  type: Lab Sessions
+
+- year: 2025
+  university: ESIR Université de Rennes
+  audience: Graduate students in Computer Science – Information Systems option
+  course: Machine Learning
+  hours: 24
+  type: Lab Sessions

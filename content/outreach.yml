@@ -1,0 +1,36 @@
+# Scientific outreach activities
+# Inline formatting supported: **bold**, *italic*, [label](url)
+# Optional per-entry field: show_on: [website, cv] (defaults to both)
+
+- title: Ma thèse, une sacrée histoire
+  title_lang: fr
+  description: >-
+    Participation in the « Ma thèse, une sacrée histoire » blog project and training initiative by Inria Centre at the University of Rennes, focusing on scientific mediation and communicating digital science research to the general public.
+  links:
+    - label: Interactive version
+      url: https://youwanmahe.fr/MTSH
+      external: false
+    - label: Poster version
+      url: https://project.inria.fr/matheseunesacreehistoire/journal-entrainement-doctorant-ia-neuroimagerie/
+
+- title: Fête de la science 2025 (Science Festival)
+  description: >-
+    Presentation of my research work and the challenges of AI technologies at the Village des Sciences, Ploufragan (October 2025).
+
+- title: "1 scientifique, 1 classe : chiche !"
+  title_lang: fr
+  description: "One-hour invited talks for high school students on the challenges of AI technologies:"
+  bullets:
+    - Lycée La Mennais, Ploërmel (56), June 2025
+    - Lycée Rabelais, Saint-Brieuc (22) — prizegiving ceremony “Trophée NSI”
+  links:
+    - label: More information
+      url: https://chiche.inria.fr/
+
+- title: Semaine du cerveau (Brain Week)
+  emoji: "🧠"
+  description: >-
+    Organisation and preparation of a quiz about neuroimaging research (the jobs, image processing, neuroimaging methods, findings about the brain, etc.), presented during the 2025 edition (March 2025) at Café des Champs Libres, Rennes.
+  links:
+    - label: More information
+      url: https://www.semaineducerveau.fr/

@@ -1,0 +1,26 @@
+# Education entries (reverse chronological)
+# Optional per-entry field: show_on: [website, cv] (defaults to both)
+
+- degree: PhD in Computer Science
+  dates: Nov. 2024 – present
+  details: Anomaly detection and segmentation for the characterization of post-stroke recovery
+  institution: Université de Rennes, Rennes (FR) & Siemens Healthineers, Courbevoie (FR)
+
+- degree: Master’s degree in Nanomedicine & Structural Biology
+  dates: Sept. 2022 – June 2024
+  institution: Université Grenoble Alpes, Grenoble (FR)
+  honors: With high honours
+
+- degree: Master’s degree in Biomedical Engineering
+  dates: Sept. 2022 – June 2024
+  institution: Institut National Polytechnique de Grenoble, Grenoble (FR)
+  honors: With highest honours
+
+- degree: Bachelor of Engineering
+  dates: Sept. 2021 – June 2022
+  institution: Institut National Polytechnique de Grenoble, Grenoble (FR)
+
+- degree: Bachelor of Technology in Instrumentation and Measurement
+  dates: Sept. 2019 – June 2021
+  institution: Université de Rennes 1, Lannion (FR)
+  honors: With highest honours

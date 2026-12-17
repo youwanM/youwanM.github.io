@@ -1,0 +1,46 @@
+# Research experience entries (reverse chronological)
+# Optional per-entry field: show_on: [website, cv] (defaults to both)
+
+- role: Visiting Scholar
+  dates: June – Aug. 2026
+  supervisors:
+    - name: Pr. Simon K. Warfield
+      url: http://crl.med.harvard.edu/labmembers/simonwarfield/
+    - name: Dr. Davood Karimi
+      url: http://crl.med.harvard.edu/labmembers/davoodkarimi/
+  topic: Post-stroke recovery prediction using foundation models and tabular clinical data
+  location: Computational Radiology Laboratory, Boston Children’s Hospital, Harvard Medical School, Boston, MA, USA
+
+- role: PhD in Computer Science
+  dates: Nov. 2024 – present
+  supervisors:
+    - name: Dr. Elise Bannier
+      url: https://team.inria.fr/empenn/team-members/elise-bannier/
+    - name: Pr. Elisa Fromont
+      url: http://people.irisa.fr/Elisa.Fromont/
+    - name: Pr. Francesca Galassi
+      url: https://team.inria.fr/empenn/team-members/francesca-galassi/
+    - name: Dr. Stéphanie Leplaideur
+      url: https://team.inria.fr/empenn/stephanie-leplaideur/
+  topic: Anomaly detection and segmentation for the characterization of post-stroke recovery
+  location: Univ Rennes, Inria, CNRS, Inserm, IRISA UMR 6074, Empenn, Rennes, France
+
+- role: Master Internship (2nd year)
+  dates: Feb. – June 2024
+  supervisors:
+    - name: Dr. Burhan Rashid Hussein
+      url: https://burhr2.github.io/
+    - name: Dr. Cedric Meurée
+      url: https://team.inria.fr/empenn/team-members/cedric-meuree/
+    - name: Pr. Francesca Galassi
+      url: https://team.inria.fr/empenn/team-members/francesca-galassi/
+  topic: Improving multiple sclerosis lesions segmentation in 3D spinal cord magnetic resonance images with recent advancements in deep learning
+  location: Univ Rennes, Inria, CNRS, Inserm, IRISA UMR 6074, Empenn, Rennes, France
+
+- role: Master Internship (1st year)
+  dates: Feb. – June 2023  # Verify exact months (was mistakenly '2024' in old cv.tex)
+  supervisors:
+    - name: Pr. Marina Eckermann
+      url: https://www.iap.unibe.ch/about_us/staff_biomedical_photonics/prof_dr_eckermann_marina/index_eng.html
+  topic: Multi-modal X-ray data analysis of brain tissue
+  location: European Synchrotron Radiation Facility (ESRF), Grenoble, France

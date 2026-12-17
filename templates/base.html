@@ -4,22 +4,24 @@
 	<meta charset="utf-8">
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Publications – Youwan Mahé</title>
-	<meta name="description" content="Publications, posters and talks by Youwan Mahé on stroke imaging, anomaly detection and deep learning.">
+	<title>{{ page_title }}</title>
+	<meta name="description" content="{{ page_description }}">
 	<meta property="og:type" content="website">
-	<meta property="og:title" content="Publications – Youwan Mahé">
-	<meta property="og:description" content="Publications, posters and talks by Youwan Mahé on stroke imaging, anomaly detection and deep learning.">
+	<meta property="og:title" content="{{ page_title }}">
+	<meta property="og:description" content="{{ page_description }}">
 	<link rel="shortcut icon" type="image/png" href="assets/logo/favicon.png">
 	<link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700&amp;display=swap" rel="stylesheet">
 	<link rel="stylesheet" href="assets/css/font-awesome.min.css">
 	<link rel="stylesheet" href="assets/css/bootstrap.min.css">
 	<link rel="stylesheet" href="assets/css/bootsnav.css">
 	<link rel="stylesheet" href="assets/css/style.css">
-	<link rel="stylesheet" href="assets/css/stylepubli.css">
+	{% block extra_css %}{% endblock %}
 	<link rel="stylesheet" href="assets/css/responsive.css">
 	<link rel="stylesheet" href="assets/css/custom.css">
+	{% block extra_head %}{% endblock %}
 </head>
 <body>
+	<a class="skip-link" href="#main-content">Skip to main content</a>
 	<header class="top-area">
 		<div class="header-area">
 			<nav class="navbar navbar-default bootsnav navbar-fixed dark no-background" aria-label="Main navigation">
@@ -28,15 +30,13 @@
 						<button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-menu" aria-controls="navbar-menu" aria-expanded="false" aria-label="Toggle navigation">
 							<i class="fa fa-bars" aria-hidden="true"></i>
 						</button>
-						<a class="navbar-brand" href="index.html">Youwan Mahé</a>
+						<a class="navbar-brand" href="index.html">{{ profile.name }}</a>
 					</div>
 					<div class="collapse navbar-collapse menu-ui-design" id="navbar-menu">
 						<ul class="nav navbar-nav navbar-right" data-in="fadeInDown" data-out="fadeOutUp">
-					<li class="fixed-menu"><a href="index.html#Aboutme">About me</a></li>
-					<li class="fixed-menu"><a href="curriculum.html">Curriculum</a></li>
-					<li class="fixed-menu"><a href="publications.html" class="active" aria-current="page">Publications</a></li>
-					<li class="fixed-menu"><a href="community.html">Community</a></li>
-					<li class="fixed-menu"><a href="outreach.html">Outreach</a></li>
+							{% for item in nav_items %}
+							<li class="fixed-menu"><a href="{{ item.href }}"{% if active_page == item.id %} class="active" aria-current="page"{% endif %}>{{ item.label }}</a></li>
+							{% endfor %}
 						</ul>
 					</div>
 				</div>
@@ -45,28 +45,21 @@
 		<div class="clearfix"></div>
 	</header>
 
-	<section id="Publications">
-		<div class="section-heading text-center">
-			<h1>Publications</h1>
-		</div>
-		<p class="pub-intro">Automatically updated from <a href="https://cv.hal.science/youwan" target="_blank" rel="noopener">HAL</a>.</p>
-		<div class="container_publications">
-			<p>EMPTY PAGE. Please visit my main website: <a href="https://youwanmahe.fr/publications">https://youwanmahe.fr/publications</a></p>
-		</div>
-	</section>
+	<main id="main-content">
+	{% block content %}{% endblock %}
+	</main>
 
 	<footer id="footer-copyright" class="footer-copyright">
 		<div class="container">
 			<div class="hm-footer-copyright text-center">
-				<p>&copy; 2026 Youwan Mahé</p>
+				<p>&copy; {{ profile.copyright_year }} {{ profile.name }}</p>
 			</div>
 		</div>
 		<div id="scroll-Top">
-			<div class="return-to-top"><i class="fa fa-angle-up" id="scroll-top" aria-hidden="true"></i></div>
+			<button type="button" class="return-to-top" aria-label="Back to top"><i class="fa fa-angle-up" id="scroll-top" aria-hidden="true"></i></button>
 		</div>
 	</footer>
 
-	<!-- Scripts conservés tels quels : assets/js/custom.js n'a pas été relu (voir README) -->
 	<script src="assets/js/jquery.js"></script>
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js"></script>
 	<script src="assets/js/bootstrap.min.js"></script>

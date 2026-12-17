@@ -1,0 +1,283 @@
+[
+  {
+    "label_s": "Youwan Mahé, Elise Bannier, Stéphanie Leplaideur, Elisa Fromont, Francesca Galassi. Unsupervised Deep Generative Models for Anomaly Detection in Neuroimaging: A Systematic Scoping Review. Biomedical Signal Processing and Control, 2026, 130, pp.111572. &#x27E8;10.1016/j.bspc.2026.111572&#x27E9;. &#x27E8;hal-05304920v3&#x27E9;",
+    "title_s": [
+      "Unsupervised Deep Generative Models for Anomaly Detection in Neuroimaging: A Systematic Scoping Review"
+    ],
+    "journalTitle_s": "Biomedical Signal Processing and Control",
+    "authFullName_s": [
+      "Youwan Mahé",
+      "Elise Bannier",
+      "Stéphanie Leplaideur",
+      "Elisa Fromont",
+      "Francesca Galassi"
+    ],
+    "language_s": [
+      "en"
+    ],
+    "halId_s": "hal-05304920",
+    "uri_s": "https://inria.hal.science/hal-05304920v3",
+    "docType_s": "ART",
+    "page_s": "111572",
+    "volume_s": "130",
+    "doiId_s": "10.1016/j.bspc.2026.111572",
+    "producedDate_tdate": "2026-10-02T00:00:00Z",
+    "producedDateY_i": 2026,
+    "producedDateM_i": 10,
+    "files_s": [
+      "https://inria.hal.science/hal-05304920/file/2510.14462v3.pdf"
+    ]
+  },
+  {
+    "label_s": "Youwan Mahé, Axel Plessis, Stéphanie Leplaideur, Elise Bannier, Florent Leray, et al.. StrokeSeg2: Stroke Lesion Segmentation in Clinical Research Workflows. Medical Image Computing and Computer Assisted Intervention -- MICCAI 2026 Workshops and Challenges, Oct 2026, Strasbourg, France. &#x27E8;hal-05700258v2&#x27E9;",
+    "title_s": [
+      "StrokeSeg2: Stroke Lesion Segmentation in Clinical Research Workflows"
+    ],
+    "conferenceTitle_s": "Medical Image Computing and Computer Assisted Intervention -- MICCAI 2026 Workshops and Challenges",
+    "authFullName_s": [
+      "Youwan Mahé",
+      "Axel Plessis",
+      "Stéphanie Leplaideur",
+      "Elise Bannier",
+      "Florent Leray",
+      "Francesca Galassi"
+    ],
+    "country_s": "fr",
+    "language_s": [
+      "en"
+    ],
+    "halId_s": "hal-05700258",
+    "uri_s": "https://hal.science/hal-05700258v2",
+    "docType_s": "COMM",
+    "city_s": "Strasbourg",
+    "volume_s": "LNCS 17265",
+    "producedDate_tdate": "2026-10-01T00:00:00Z",
+    "producedDateY_i": 2026,
+    "producedDateM_i": 10,
+    "files_s": [
+      "https://hal.science/hal-05700258/file/EMA_002.pdf"
+    ]
+  },
+  {
+    "label_s": "Youwan Mahé, Elise Bannier, Stéphanie Leplaideur, Elisa Fromont, Francesca Galassi. Unsupervised Detection of Post-Stroke Brain Abnormalities. ISBI 2026 - 23rd IEEE International Symposium on Biomedical Imaging, Apr 2026, London, United Kingdom. &#x27E8;hal-05335158v2&#x27E9;",
+    "title_s": [
+      "Unsupervised Detection of Post-Stroke Brain Abnormalities"
+    ],
+    "conferenceTitle_s": "ISBI 2026 - 23rd IEEE International Symposium on Biomedical Imaging",
+    "authFullName_s": [
+      "Youwan Mahé",
+      "Elise Bannier",
+      "Stéphanie Leplaideur",
+      "Elisa Fromont",
+      "Francesca Galassi"
+    ],
+    "country_s": "gb",
+    "language_s": [
+      "en"
+    ],
+    "halId_s": "hal-05335158",
+    "uri_s": "https://hal.science/hal-05335158v2",
+    "docType_s": "COMM",
+    "city_s": "London",
+    "publisher_s": [
+      "IEEE"
+    ],
+    "producedDate_tdate": "2026-04-08T00:00:00Z",
+    "producedDateY_i": 2026,
+    "producedDateM_i": 4,
+    "files_s": [
+      "https://hal.science/hal-05335158/file/ISBI26_paper_%20315.pdf"
+    ]
+  },
+  {
+    "label_s": "Yann Kerverdo, Florent Leray, Youwan Mahé, Stéphanie Leplaideur, Francesca Galassi. StrokeSeg: A Lightweight Tool for Stroke Lesion Segmentation in Clinical Research. ISBI 2026 - IEEE 23rd International Symposium on Biomedical Imaging, Apr 2026, London, United Kingdom. &#x27E8;hal-05335119v3&#x27E9;",
+    "title_s": [
+      "StrokeSeg: A Lightweight Tool for Stroke Lesion Segmentation in Clinical Research"
+    ],
+    "conferenceTitle_s": "ISBI 2026 - IEEE 23rd International Symposium on Biomedical Imaging",
+    "authFullName_s": [
+      "Yann Kerverdo",
+      "Florent Leray",
+      "Youwan Mahé",
+      "Stéphanie Leplaideur",
+      "Francesca Galassi"
+    ],
+    "country_s": "gb",
+    "language_s": [
+      "en"
+    ],
+    "halId_s": "hal-05335119",
+    "uri_s": "https://hal.science/hal-05335119v3",
+    "docType_s": "POSTER",
+    "city_s": "London",
+    "producedDate_tdate": "2026-04-08T00:00:00Z",
+    "producedDateY_i": 2026,
+    "producedDateM_i": 4,
+    "files_s": [
+      "https://hal.science/hal-05335119/file/isbi26-poster-Kerverdo.pdf"
+    ]
+  },
+  {
+    "label_s": "Youwan Mahé, Elise Bannier, Francesca Galassi. Stroke Research Projects at Empenn. Mind Seminar, Mar 2026, Saclay (CEA), France. 2026. &#x27E8;hal-05573442&#x27E9;",
+    "title_s": [
+      "Stroke Research Projects at Empenn"
+    ],
+    "conferenceTitle_s": "Mind Seminar",
+    "authFullName_s": [
+      "Youwan Mahé",
+      "Elise Bannier",
+      "Francesca Galassi"
+    ],
+    "country_s": "fr",
+    "language_s": [
+      "en"
+    ],
+    "halId_s": "hal-05573442",
+    "uri_s": "https://inria.hal.science/hal-05573442v1",
+    "docType_s": "PRESCONF",
+    "city_s": "Saclay (CEA)",
+    "producedDate_tdate": "2026-03-17T00:00:00Z",
+    "producedDateY_i": 2026,
+    "producedDateM_i": 3,
+    "files_s": [
+      "https://inria.hal.science/hal-05573442/file/PresentationSeminaireMIND.pdf"
+    ]
+  },
+  {
+    "label_s": "Alessandro Di Matteo, Youwan Mahé, Stéphanie Leplaideur, Isabelle Bonan, Elise Bannier, et al.. Deep Learning and Multi-Modal MRI for the Segmentation of Sub-Acute and Chronic Stroke Lesions. Pattern Recognition Letters, 2026, 199, pp.225-231. &#x27E8;10.1016/j.patrec.2025.11.017&#x27E9;. &#x27E8;hal-04647365v3&#x27E9;",
+    "title_s": [
+      "Deep Learning and Multi-Modal MRI for the Segmentation of Sub-Acute and Chronic Stroke Lesions"
+    ],
+    "journalTitle_s": "Pattern Recognition Letters",
+    "authFullName_s": [
+      "Alessandro Di Matteo",
+      "Youwan Mahé",
+      "Stéphanie Leplaideur",
+      "Isabelle Bonan",
+      "Elise Bannier",
+      "Francesca Galassi"
+    ],
+    "language_s": [
+      "en"
+    ],
+    "halId_s": "hal-04647365",
+    "uri_s": "https://inria.hal.science/hal-04647365v3",
+    "docType_s": "ART",
+    "page_s": "225-231",
+    "volume_s": "199",
+    "doiId_s": "10.1016/j.patrec.2025.11.017",
+    "producedDate_tdate": "2026-01-01T00:00:00Z",
+    "producedDateY_i": 2026,
+    "producedDateM_i": 1,
+    "files_s": [
+      "https://inria.hal.science/hal-04647365/file/1-s2.0-S0167865525003745-main.pdf"
+    ]
+  },
+  {
+    "label_s": "Youwan Mahé. IA Vs Lycéen : Entraîne ton cerveau !. 1 scientifique, 1 classe : chiche !, Jun 2025, Ploërmel, France. 2025. &#x27E8;hal-05106753&#x27E9;",
+    "title_s": [
+      "IA Vs Lycéen : Entraîne ton cerveau !"
+    ],
+    "conferenceTitle_s": "1 scientifique, 1 classe : chiche !",
+    "authFullName_s": [
+      "Youwan Mahé"
+    ],
+    "country_s": "fr",
+    "language_s": [
+      "fr"
+    ],
+    "halId_s": "hal-05106753",
+    "uri_s": "https://inria.hal.science/hal-05106753v1",
+    "docType_s": "PRESCONF",
+    "city_s": "Ploërmel",
+    "producedDate_tdate": "2025-06-10T00:00:00Z",
+    "producedDateY_i": 2025,
+    "producedDateM_i": 6,
+    "files_s": [
+      "https://inria.hal.science/hal-05106753/file/PresentationLyce%CC%81eLM.pdf"
+    ]
+  },
+  {
+    "label_s": "Youwan Mahé. Segmentation des lésions chroniques de l’AVC par IA. 2025 - Séminaire des manipulateurs en électroradiologie CHU Rennes, May 2025, Rennes, France. 2025. &#x27E8;hal-05069448&#x27E9;",
+    "title_s": [
+      "Segmentation des lésions chroniques de l’AVC par IA"
+    ],
+    "conferenceTitle_s": "2025 - Séminaire des manipulateurs en électroradiologie CHU Rennes",
+    "authFullName_s": [
+      "Youwan Mahé"
+    ],
+    "country_s": "fr",
+    "language_s": [
+      "fr"
+    ],
+    "halId_s": "hal-05069448",
+    "uri_s": "https://inria.hal.science/hal-05069448v1",
+    "docType_s": "PRESCONF",
+    "city_s": "Rennes",
+    "producedDate_tdate": "2025-05-13T00:00:00Z",
+    "producedDateY_i": 2025,
+    "producedDateM_i": 5,
+    "files_s": [
+      "https://inria.hal.science/hal-05069448/file/Segmentation%20des%20lesions%20chroniques%20de%20l%E2%80%99AVC%20par%20IA.pdf"
+    ]
+  },
+  {
+    "label_s": "Youwan Mahé, Stéphanie Leplaideur, Elisa Fromont, Elise Bannier, Francesca Galassi. Détection et segmentation des anomalies cérébrales post-AVC. IABM 2025 - Colloque Français d'Intelligence Artificielle en Imagerie Biomédicale, Mar 2025, Nice, France. pp.1-2, 2025. &#x27E8;hal-04910273&#x27E9;",
+    "title_s": [
+      "Détection et segmentation des anomalies cérébrales post-AVC"
+    ],
+    "conferenceTitle_s": "IABM 2025 - Colloque Français d'Intelligence Artificielle en Imagerie Biomédicale",
+    "authFullName_s": [
+      "Youwan Mahé",
+      "Stéphanie Leplaideur",
+      "Elisa Fromont",
+      "Elise Bannier",
+      "Francesca Galassi"
+    ],
+    "country_s": "fr",
+    "language_s": [
+      "fr"
+    ],
+    "halId_s": "hal-04910273",
+    "uri_s": "https://hal.science/hal-04910273v1",
+    "docType_s": "POSTER",
+    "city_s": "Nice",
+    "page_s": "1-2",
+    "producedDate_tdate": "2025-03-17T00:00:00Z",
+    "producedDateY_i": 2025,
+    "producedDateM_i": 3,
+    "files_s": [
+      "https://hal.science/hal-04910273/file/IABM25MAHEGALASSIFROMONTLEPLAIDEURBANNIER.pdf"
+    ]
+  },
+  {
+    "label_s": "Fanny Dégeilh, Nolwenn Jégou, Valentine Chouquet, Youwan Mahé, Carla Joud, et al.. A la découverte des métiers de la recherche en neuroimagerie. 2025 - 27e édition de la Semaine du Cerveau, Mar 2025, Rennes, France. 2025. &#x27E8;hal-05017147&#x27E9;",
+    "title_s": [
+      "A la découverte des métiers de la recherche en neuroimagerie"
+    ],
+    "conferenceTitle_s": "2025 - 27e édition de la Semaine du Cerveau",
+    "authFullName_s": [
+      "Fanny Dégeilh",
+      "Nolwenn Jégou",
+      "Valentine Chouquet",
+      "Youwan Mahé",
+      "Carla Joud",
+      "Constance Bocquillon",
+      "François Le Jeune",
+      "Mathilde Liffran",
+      "Sébastien Dam",
+      "Camille O Muller"
+    ],
+    "country_s": "fr",
+    "language_s": [
+      "fr"
+    ],
+    "halId_s": "hal-05017147",
+    "uri_s": "https://hal.science/hal-05017147v1",
+    "docType_s": "PRESCONF",
+    "city_s": "Rennes",
+    "producedDate_tdate": "2025-03-10T00:00:00Z",
+    "producedDateY_i": 2025,
+    "producedDateM_i": 3
+  }
+]

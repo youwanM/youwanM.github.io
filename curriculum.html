@@ -19,6 +19,7 @@
 	<link rel="stylesheet" href="assets/css/custom.css">
 </head>
 <body>
+	<a class="skip-link" href="#main-content">Skip to main content</a>
 	<header class="top-area">
 		<div class="header-area">
 			<nav class="navbar navbar-default bootsnav navbar-fixed dark no-background" aria-label="Main navigation">
@@ -31,11 +32,11 @@
 					</div>
 					<div class="collapse navbar-collapse menu-ui-design" id="navbar-menu">
 						<ul class="nav navbar-nav navbar-right" data-in="fadeInDown" data-out="fadeOutUp">
-					<li class="fixed-menu"><a href="index.html#Aboutme">About me</a></li>
-					<li class="fixed-menu"><a href="curriculum.html" class="active" aria-current="page">Curriculum</a></li>
-					<li class="fixed-menu"><a href="publications.html">Publications</a></li>
-					<li class="fixed-menu"><a href="community.html">Community</a></li>
-					<li class="fixed-menu"><a href="outreach.html">Outreach</a></li>
+							<li class="fixed-menu"><a href="index.html#Aboutme">About me</a></li>
+							<li class="fixed-menu"><a href="curriculum.html" class="active" aria-current="page">Curriculum</a></li>
+							<li class="fixed-menu"><a href="publications.html">Publications</a></li>
+							<li class="fixed-menu"><a href="community.html">Community</a></li>
+							<li class="fixed-menu"><a href="outreach.html">Outreach</a></li>
 						</ul>
 					</div>
 				</div>
@@ -44,13 +45,17 @@
 		<div class="clearfix"></div>
 	</header>
 
+	<main id="main-content">
 	<section id="Curriculum" class="page-section">
 		<div class="container">
 			<h1 class="sr-only">Curriculum</h1>
 			<p><a class="btn-download" href="assets/files/CV.pdf" download>Download my CV (PDF)</a></p>
-			<embed class="cv-embed" src="./assets/files/CV.pdf" type="application/pdf" title="Curriculum vitae of Youwan Mahé">
+			<object class="cv-embed" data="./assets/files/CV.pdf" type="application/pdf" aria-label="Curriculum vitae of Youwan Mahé">
+				<p class="cv-fallback">Your browser does not support inline PDF viewing. <a href="assets/files/CV.pdf" target="_blank" rel="noopener">Open the CV (PDF)</a> or <a href="assets/files/CV.pdf" download>download it</a>.</p>
+			</object>
 		</div>
 	</section>
+	</main>
 
 	<footer id="footer-copyright" class="footer-copyright">
 		<div class="container">
@@ -59,11 +64,10 @@
 			</div>
 		</div>
 		<div id="scroll-Top">
-			<div class="return-to-top"><i class="fa fa-angle-up" id="scroll-top" aria-hidden="true"></i></div>
+			<button type="button" class="return-to-top" aria-label="Back to top"><i class="fa fa-angle-up" id="scroll-top" aria-hidden="true"></i></button>
 		</div>
 	</footer>
 
-	<!-- Scripts conservés tels quels : assets/js/custom.js n'a pas été relu (voir README) -->
 	<script src="assets/js/jquery.js"></script>
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js"></script>
 	<script src="assets/js/bootstrap.min.js"></script>

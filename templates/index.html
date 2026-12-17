@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block extra_head %}
+	<script type="application/ld+json">{{ json_ld | safe }}</script>
+{% endblock %}
+
+{% block content %}
+	<section id="Aboutme" class="page-section">
+		<div class="container">
+			<div class="about-content">
+				<div class="row">
+					<div class="col-sm-6">
+						<div class="single-about-txt">
+							<h1>{{ profile.about.greeting | replace('👋', '') | trim }} <span aria-hidden="true">👋</span></h1>
+							<p>
+								{{ profile.about.intro_website | md_html }}
+								<br><br>
+								{{ profile.about.research_heading | md_html }}<br>
+								{% for item in profile.about.research_highlights if item | visible_on('website') -%}
+								<span aria-hidden="true">{{ item.emoji }}</span> {{ item.text | md_html }}<br>
+								{% endfor -%}
+								<br>
+								{% for note in profile.about.personal_notes if note | visible_on('website') -%}
+								<span aria-hidden="true">{{ note.emoji }}</span> {{ note.text | md_html }}<br>
+								{% endfor -%}
+								<br>
+								<span aria-hidden="true">📧</span> <code>{{ profile.contact.email_display }}</code>
+							</p>
+						</div>
+					</div>
+					<div class="col-sm-offset-1 col-sm-4">
+						<div class="single-about-img">
+							<img src="{{ profile.portrait.src }}" alt="{{ profile.portrait.alt }}">
+							<div class="about-list-icon">
+								<ul class="no-bullets">
+									<li><a href="mailto:{{ profile.contact.email_mailto }}" title="{{ profile.contact.email_display }}" aria-label="Email: {{ profile.contact.email_display }}"><i class="fa fa-envelope" aria-hidden="true"></i></a></li>
+									<li><a href="{{ profile.contact.scholar_url }}" target="_blank" rel="noopener" aria-label="Google Scholar"><i class="fa fa-graduation-cap" aria-hidden="true"></i></a></li>
+									<li><a href="https://github.com/{{ profile.contact.github }}" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa fa-github" aria-hidden="true"></i></a></li>
+									<li><a href="https://www.linkedin.com/in/{{ profile.contact.linkedin }}/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+{% endblock %}

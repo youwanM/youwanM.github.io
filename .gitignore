@@ -1,1 +1,19 @@
+.DS_Store
 .DS_STORE
+__pycache__/
+*.pyc
+_site/
+
+# LaTeX build artifacts
+cv/*.aux
+cv/*.bbl
+cv/*.bcf
+cv/*.blg
+cv/*.fdb_latexmk
+cv/*.fls
+cv/*.log
+cv/*.out
+cv/*.run.xml
+cv/*.synctex*
+cv/*.toc
+cv/cv.pdf

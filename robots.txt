@@ -1,4 +1,3 @@
 User-agent: *
-Disallow: /publications_empty.html
 
 Sitemap: https://youwanmahe.fr/sitemap.xml

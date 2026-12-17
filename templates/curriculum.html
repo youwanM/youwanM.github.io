@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block content %}
+	<section id="Curriculum" class="page-section">
+		<div class="container">
+			<h1 class="sr-only">Curriculum</h1>
+			<p><a class="btn-download" href="assets/files/CV.pdf" download>Download my CV (PDF)</a></p>
+			<object class="cv-embed" data="./assets/files/CV.pdf" type="application/pdf" aria-label="Curriculum vitae of {{ profile.name }}">
+				<p class="cv-fallback">Your browser does not support inline PDF viewing. <a href="assets/files/CV.pdf" target="_blank" rel="noopener">Open the CV (PDF)</a> or <a href="assets/files/CV.pdf" download>download it</a>.</p>
+			</object>
+		</div>
+	</section>
+{% endblock %}

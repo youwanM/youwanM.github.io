@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+{% block content %}
+	<section id="Community" class="page-section">
+		<div class="section-heading text-center">
+			<h1>Community</h1>
+		</div>
+		<div class="container">
+			<h2 class="subsection">Conferences &amp; seminars <span aria-hidden="true">🗣️</span></h2>
+			<ul>
+				{% for item in community.seminars if item | visible_on('website') %}
+				<li>
+					<h3>{{ item.title }}</h3>
+					<p>
+						{{ item.description | md_html }}
+						{% if item.links %}
+						{% for lnk in item.links %}[<a href="{{ lnk.url }}" target="_blank" rel="noopener">{{ lnk.label }}</a>]{% if not loop.last %} {% endif %}{% endfor %}
+						{% endif %}
+					</p>
+				</li>
+				{% endfor %}
+			</ul>
+			<h2 class="subsection">Awards <span aria-hidden="true">🏆</span></h2>
+			<ul>
+				{% for item in community.awards if item | visible_on('website') %}
+				<li>
+					<h3>{{ item.title }}</h3>
+					<p>{{ item.description | md_html }}</p>
+					{% if item.links %}
+					<p>{% for lnk in item.links %}<a href="{{ lnk.url }}" target="_blank" rel="noopener">{{ lnk.label }}</a>{% if not loop.last %} &middot; {% endif %}{% endfor %}</p>
+					{% endif %}
+				</li>
+				{% endfor %}
+			</ul>
+		</div>
+	</section>
+{% endblock %}
