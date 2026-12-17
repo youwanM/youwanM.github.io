@@ -14,7 +14,7 @@ seo:
   home_description: PhD student in the Empenn and MALT research teams. Anomaly detection and segmentation of stroke lesions in brain MRI.
 
 contact:
-  email_display: "youwan.mahe@{inria.fr,gmail.com}"
+  email_display: "youwan.mahe@inria.fr"
   email_mailto: youwan.mahe@inria.fr
   github: youwanM
   linkedin: youwan-mahe
