@@ -1,0 +1,46 @@
+# Publications configuration for query_HAL.py
+# Feeds BOTH publications.html (website) and cv/references.bib (CV).
+
+idhal: youwan
+highlight_author: Youwan Mahé
+cache_file: data/hal_cache.json
+
+# Categories rendered on the website (in display order; empty categories are omitted)
+website:
+  categories:
+    - Journal articles
+    - Conference papers
+    - Preprints
+    - Posters
+    - Talks & presentations
+  # If non-empty, ONLY these HAL IDs (and manual IDs) appear on the website:
+  whitelist: []
+  # HAL IDs to hide from the website:
+  exclude: []
+
+# Categories rendered in the CV Publications section (talks are listed under Community/Outreach)
+cv:
+  categories:
+    - Journal articles
+    - Conference papers
+    - Preprints
+    - Posters
+  # If non-empty, ONLY these HAL IDs (and manual IDs) appear on the CV:
+  whitelist: []
+  # HAL IDs to hide from the CV:
+  exclude: []
+
+# Per-publication overrides keyed by HAL ID (e.g. hal-05304920).
+# Supported override fields:
+#   title, authors (list), category, venue, venue_rest, year, month,
+#   volume, pages, address, publisher, doi, url, pdf, bib_type
+overrides: {}
+  # Example:
+  # hal-05304920:
+  #   year: 2027
+  #   venue: Biomedical Signal Processing and Control
+
+# Extra publications not (yet) on HAL.
+# Each entry may include: id, category, title, authors (list), venue, year,
+# month, volume, pages, address, publisher, doi, url, pdf, lang, show_on ([website, cv])
+manual: []

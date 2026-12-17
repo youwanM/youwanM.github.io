@@ -1,0 +1,60 @@
+# Personal profile & site-wide configuration
+# Inline formatting supported in text fields: **bold**, *italic*, [label](url)
+
+name: Youwan Mahé
+position: PhD Student
+location: Rennes, France
+site_url: https://youwanmahe.fr
+domain: youwanmahe.fr
+copyright_year: 2026
+
+seo:
+  title_suffix: Youwan Mahé
+  home_title: Youwan Mahé – PhD student in AI for neuroimaging
+  home_description: PhD student in the Empenn and MALT research teams. Anomaly detection and segmentation of stroke lesions in brain MRI.
+
+contact:
+  email_display: "youwan.mahe@{inria.fr,gmail.com}"
+  email_mailto: youwan.mahe@inria.fr
+  github: youwanM
+  linkedin: youwan-mahe
+  scholar_id: UrC6bWcAAAAJ
+  scholar_url: https://scholar.google.com/citations?user=UrC6bWcAAAAJ&hl=en
+  hal_id: youwan
+  hal_cv_url: https://cv.hal.science/youwan
+
+portrait:
+  src: assets/images/about/portrait.jpg
+  alt: Portrait
+
+affiliations:
+  - name: Empenn
+    url: https://team.inria.fr/empenn/
+  - name: MALT
+    url: https://team.inria.fr/malt/
+
+about:
+  greeting: "Welcome to my website! 👋"
+  # Shared bio paragraph (rendered on both Website and CV; website appends supervisors automatically if present)
+  intro_website: >-
+    I am a **PhD student** within the [Empenn](https://team.inria.fr/empenn/) and [MALT](https://team.inria.fr/malt/) research teams, funded by [Siemens Healthineers](https://www.siemens-healthineers.com/). My PhD project, **Anomaly detection and segmentation for the characterization of post-stroke recovery**, is conducted under the supervision of Dr. [Elise Bannier](https://team.inria.fr/empenn/team-members/elise-bannier/), Pr. [Elisa Fromont](http://people.irisa.fr/Elisa.Fromont/), Pr. [Francesca Galassi](https://team.inria.fr/empenn/team-members/francesca-galassi/) and Dr. [Stéphanie Leplaideur](https://team.inria.fr/empenn/stephanie-leplaideur/).
+  intro_cv: >-
+    I am a PhD student within the [Empenn](https://team.inria.fr/empenn/) and [MALT](https://team.inria.fr/malt/) research teams, funded by [Siemens Healthineers](https://www.siemens-healthineers.com/). My PhD research focuses on anomaly detection and segmentation for the characterization of post-stroke recovery.
+
+  research_heading: "Research on **detection of central nervous system lesions**:"
+  research_highlights:
+    - emoji: "🤖"
+      text: "**Fully supervised** segmentation of multiple sclerosis lesions in the spinal cord using **CNN** & **Transformers** architectures."
+      show_on: [website]
+    - emoji: "🖼️"
+      text: "**Unsupervised** detection of brain stroke lesions using deep generative architectures."
+      show_on: [website]
+
+  personal_notes:
+    - emoji: "🔧"
+      text: "**Aircraft mechanic** (Part-66L) and glider **pilot**"
+      show_on: [website]
+    - emoji: "📝"
+      text: "Naturally curious, with a passion for exploring **electronics**, **meteorology**, **chemistry**, **physics** and **AI**."
+      cv_text: "I am naturally curious with a passion for exploring electronics, meteorology, chemistry, physics, and AI."
+      show_on: [website, cv]

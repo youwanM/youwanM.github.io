@@ -1,0 +1,57 @@
+# Community involvement: conferences, seminars, service, and awards
+# Inline formatting supported: **bold**, *italic*, [label](url)
+# Optional per-entry field: show_on: [website, cv] (defaults to both)
+
+seminars:
+  - title: OuestMR 2026 — Workshop Organizer
+    date: December 14, 2026
+    location: Rennes, France
+    description: >-
+      Organizer of OuestMR, a multidisciplinary workshop by and for early-career researchers in Magnetic Resonance Imaging in North-West France, supported by the [SFRMBM](https://sfrmbm.fr/) (December 14, 2026, Inria Conference Center, Rennes, France).
+    links:
+      - label: Website
+        url: https://ouestmr.github.io/
+      - label: Press article
+        url: https://unidivers.fr/ouestmr-jeunes-chercheurs-irm/
+
+  - title: IEEE ISBI 2026 Clinical Day
+    date: April 8–11, 2026
+    location: London, UK
+    description: >-
+      Panelist at the [roundtable discussion](https://biomedicalimaging.org/2026/clinical-day/) on clinical translation of methods, better metrics, and data regulation (April 8–11, 2026, London, UK).
+
+  - title: "Invited seminar: Team MIND (CEA/Inria, Saclay, France)"
+    date: March 17, 2026
+    location: Saclay, France
+    description: Presented the current research projects of team Empenn on March 17, 2026.
+    links:
+      - label: Slides
+        url: https://inria.hal.science/hal-05573442/file/PresentationSeminaireMIND.pdf
+
+  - title: "Invited seminar: MR Technologists Seminar, CHU Rennes"
+    date: May 2025
+    location: Rennes, France
+    description: >-
+      Talk *“Segmentation des lésions chroniques de l’AVC par IA”* at the Séminaire des manipulateurs en électroradiologie, CHU Rennes (May 2025, Rennes, France).
+    links:
+      - label: Slides
+        url: https://inria.hal.science/hal-05069448/file/Segmentation%20des%20lesions%20chroniques%20de%20l%E2%80%99AVC%20par%20IA.pdf
+      - label: HAL
+        url: https://inria.hal.science/hal-05069448
+
+  - title: IABM 2025
+    date: March 2025
+    location: Nice, France
+    description: >-
+      Official photographer for the IABM (Colloque Français d’Intelligence Artificielle en Imagerie Biomédicale) conference in Nice, France.
+
+awards:
+  - title: National Laureate of the StarThèse 2025 challenge
+    year: 2025
+    description: >-
+      StarThèse is a French national programme that empowers young researchers to turn their academic thesis work into entrepreneurial projects. It supports PhD students across all disciplines in creating innovative solutions to major societal challenges.
+    cv_description: >-
+      French national programme empowering young researchers to turn academic thesis work into entrepreneurial projects addressing major societal challenges.
+    links:
+      - label: More information
+        url: https://www.pepitebretagne.fr/la-bretagne-brille-la-ceremonie-nationale-de-starthese-2025

@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block content %}
+	<section id="Outreach" class="page-section">
+		<div class="section-heading text-center">
+			<h1>Outreach</h1>
+		</div>
+		<div class="container">
+			<ul>
+				{% for item in outreach if item | visible_on('website') %}
+				<li>
+					<h2 class="entry-title"{% if item.title_lang %} lang="{{ item.title_lang }}"{% endif %}>{{ item.title }}{% if item.emoji %} <span aria-hidden="true">{{ item.emoji }}</span>{% endif %}</h2>
+					<p>{{ item.description | md_html }}</p>
+					{% if item.bullets %}
+					<p>{% for sub in item.bullets %}– {{ sub | md_html }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>
+					{% endif %}
+					{% if item.links %}
+					<p>{% for lnk in item.links %}<a href="{{ lnk.url }}"{% if lnk.external is not sameas false %} target="_blank" rel="noopener"{% endif %}>{{ lnk.label }}</a>{% if not loop.last %} &middot; {% endif %}{% endfor %}</p>
+					{% endif %}
+				</li>
+				{% endfor %}
+			</ul>
+		</div>
+	</section>
+{% endblock %}
