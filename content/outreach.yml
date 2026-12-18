@@ -4,8 +4,9 @@
 
 - title: Ma thèse, une sacrée histoire
   title_lang: fr
+  year: 2026
   description: >-
-    Participation in the « Ma thèse, une sacrée histoire » blog project and training initiative by Inria Centre at the University of Rennes, focusing on scientific mediation and communicating digital science research to the general public.
+    Participation in the 2026 edition of the « Ma thèse, une sacrée histoire » blog project and training initiative by Inria Centre at the University of Rennes, focusing on scientific mediation and communicating digital science research to the general public.
   links:
     - label: Interactive version
       url: https://youwanmahe.fr/MTSH
@@ -21,8 +22,8 @@
   title_lang: fr
   description: "One-hour invited talks for high school students on the challenges of AI technologies:"
   bullets:
+    - Lycée Rabelais, Saint-Brieuc (22), May 2026 — prizegiving ceremony “Trophée NSI”
     - Lycée La Mennais, Ploërmel (56), June 2025
-    - Lycée Rabelais, Saint-Brieuc (22) — prizegiving ceremony “Trophée NSI”
   links:
     - label: More information
       url: https://chiche.inria.fr/

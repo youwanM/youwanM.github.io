@@ -55,3 +55,14 @@ awards:
     links:
       - label: More information
         url: https://www.pepitebretagne.fr/la-bretagne-brille-la-ceremonie-nationale-de-starthese-2025
+
+reviews:
+  - venue: Machine Learning for Biomedical Imaging (MELBA)
+    kind: Journal
+    years: "2026"
+  - venue: IEEE International Symposium on Biomedical Imaging (ISBI)
+    kind: Conference
+    years: "2026"
+  - venue: Efficient Medical AI (EMA4MICCAI) Workshop
+    kind: Workshop
+    years: "2026"

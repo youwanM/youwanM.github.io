@@ -32,6 +32,18 @@
 				</li>
 				{% endfor %}
 			</ul>
+			{% set web_reviews = community.reviews | select_visible('website') %}
+			{% if web_reviews %}
+			<h2 class="subsection">Peer reviewing <span aria-hidden="true">🔍</span></h2>
+			<ul>
+				{% for item in web_reviews %}
+				<li>
+					<h3>{{ item.venue }}</h3>
+					<p>{{ item.kind }} reviewer ({{ item.years }})</p>
+				</li>
+				{% endfor %}
+			</ul>
+			{% endif %}
 		</div>
 	</section>
 {% endblock %}
